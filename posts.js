@@ -15,9 +15,41 @@
 //
 //   - id: short, unique, no spaces (it becomes the post's link)
 //   - date: year-month-day hour:minute (24-hour clock)
+//
+// A post can hold chapters instead of a body. Clicking it shows the
+// list of chapters, and each chapter opens on its own page:
+//
+//   {
+//     id: "not-memoir",
+//     title: "Not memoir",
+//     chapters: [
+//       {
+//         id: "chapter-1",
+//         title: "Chapter 1",
+//         body: `
+// The chapter's writing.
+// `
+//       },
+//     ]
+//   },
 // ============================================================
 
 const POSTS = [
+  {
+    id: "not-memoir",
+    title: "Not memoir",
+    chapters: [
+      {
+        id: "apple-farm",
+        title: "Apple Farm",
+        body: `
+One year, after the violent snowstorms had calmed down and we could finally enjoy the sun's temporary warmth, my brother went on a field trip to an apple farm. He had gone on the same trip the year before, and I was quite jealous. I wanted to go to the apple farm too, even though I didn't particularly like apples or farms. I just had this fantasy of my brother, my mom, and me arriving at a little farm with neat rows of apple trees, and my mom holding me up so high in her arms that I could pick an apple, and we would eat it together.
+
+On the day of my brother's field trip, my mom woke me up early so we could walk him to the bus stop together. I complained a lot. It felt unfair that my brother got to go and I couldn't. I didn't understand why I had to be a certain age to go to an apple farm. I didn't want to complain too much, though, because I was worried my mom would scold me, and I noticed her silence in the middle of my whining. So I stopped, and soon we arrived at the bus stop. My brother got on, and I watched the bus pull away. I felt a deep sadness watching it go. In some ways, I worried my brother would never come back, and that I would regret not hugging him and telling him I loved him, even though I was extremely jealous of him. But I also felt like I was missing an opportunity, and that it would have been so easy to get on that bus with him. As it drove off, my mom told me that next year I would be able to go to the apple farm. I was ecstatic at the idea, and we walked back home holding hands. I kept myself busy with thoughts of the apple farm next year. And finally, I was old enough. Unfortunately, my family and I moved to California.
+`
+      },
+    ]
+  },
   {
     id: "i-know-what-i-want",
     date: "2026-11-29 22:53",

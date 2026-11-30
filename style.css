@@ -315,3 +315,8 @@ main {
   display: block;
   width: 100%;
 }
+
+/* the book's name above a chapter title */
+.post .post-book {
+  margin: 0 0 6px;
+}
