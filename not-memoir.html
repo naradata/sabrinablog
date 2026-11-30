@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Not memoir - sabrina081476</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page">
+    <header class="banner">
+      <img src="images/synecdoche.jpg" alt="">
+      <h1><a href="not-memoir">not memoir</a></h1>
+    </header>
+
+    <div class="columns">
+      <main>
+        <article class="post">
+          <p class="post-book" id="back" hidden><a href="not-memoir">Not memoir</a></p>
+          <h3 id="title">Not memoir</h3>
+          <div id="content"></div>
+        </article>
+      </main>
+
+      <aside class="sidebar">
+        <nav class="sidebar-links">
+          <a href="/">home</a>
+          <a href="posts">posts</a>
+          <a href="gallery">gallery</a>
+          <a href="archive">archive</a>
+          <a href="not-memoir">not memoir</a>
+        </nav>
+      </aside>
+    </div>
+  </div>
+
+  <script src="not-memoir.js"></script>
+  <script>
+    // not-memoir lists the chapters; not-memoir?chapter=condo shows one.
+    const chapterId = new URLSearchParams(location.search).get("chapter");
+    const content = document.getElementById("content");
+
+    if (chapterId) {
+      const chapter = CHAPTERS.find((c) => c.id === chapterId);
+      document.getElementById("back").hidden = false;
+      if (chapter) {
+        document.title = chapter.title + " - Not memoir - sabrina081476";
+        document.getElementById("title").textContent = chapter.title;
+        for (const paragraph of chapter.body.trim().split(/\n\s*\n/)) {
+          const p = document.createElement("p");
+          // a single line break inside a paragraph stays a line break
+          paragraph.split("\n").forEach((line, index) => {
+            if (index > 0) p.appendChild(document.createElement("br"));
+            p.appendChild(document.createTextNode(line));
+          });
+          content.appendChild(p);
+        }
+      } else {
+        document.getElementById("title").textContent = "Chapter not found";
+      }
+    } else {
+      const list = document.createElement("ul");
+      list.className = "archive-list";
+      for (const chapter of CHAPTERS) {
+        const item = document.createElement("li");
+        const link = document.createElement("a");
+        link.href = "not-memoir?chapter=" + encodeURIComponent(chapter.id);
+        link.textContent = chapter.title;
+        item.appendChild(link);
+        list.appendChild(item);
+      }
+      content.appendChild(list);
+    }
+  </script>
+</body>
+</html>

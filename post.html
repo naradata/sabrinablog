@@ -16,7 +16,6 @@
     <div class="columns">
       <main>
         <article class="post">
-          <p class="post-book" id="post-book" hidden></p>
           <h3 id="post-title"></h3>
           <p class="post-dateline" id="post-date"></p>
           <div id="post-body"></div>
@@ -29,6 +28,7 @@
           <a href="posts">posts</a>
           <a href="gallery">gallery</a>
           <a href="archive">archive</a>
+          <a href="not-memoir">not memoir</a>
         </nav>
       </aside>
     </div>
@@ -40,10 +40,7 @@
   <script>
     // Shows the post named in the link, e.g. post?id=godsend.
     // New posts get the posts banner; old ones keep the archive banner.
-    // A post with chapters lists them; post?id=...&chapter=... shows one.
-    const params = new URLSearchParams(location.search);
-    const id = params.get("id");
-    const chapterId = params.get("chapter");
+    const id = new URLSearchParams(location.search).get("id");
     const current = POSTS.find((p) => p.id === id);
     const post = current || ARCHIVE.find((p) => p.id === id);
     if (current) {
@@ -68,55 +65,7 @@
       }
     }
 
-    function renderChapterList(book) {
-      bodyEl.textContent = "";
-      if (!book.chapters.length) {
-        const empty = document.createElement("p");
-        empty.className = "empty";
-        empty.textContent = "No chapters yet.";
-        bodyEl.appendChild(empty);
-        return;
-      }
-      const list = document.createElement("ul");
-      list.className = "archive-list";
-      for (const chapter of book.chapters) {
-        const item = document.createElement("li");
-        const link = document.createElement("a");
-        link.href = "post?id=" + encodeURIComponent(book.id) +
-          "&chapter=" + encodeURIComponent(chapter.id);
-        link.textContent = chapter.title;
-        item.appendChild(link);
-        list.appendChild(item);
-      }
-      bodyEl.appendChild(list);
-    }
-
-    const chapter = post && post.chapters && chapterId
-      ? post.chapters.find((c) => c.id === chapterId)
-      : null;
-
-    if (chapter) {
-      // one chapter: the book's name links back to its chapter list
-      document.title = chapter.title + " - " + post.title + " - sabrina081476";
-      const bookEl = document.getElementById("post-book");
-      const back = document.createElement("a");
-      back.href = "post?id=" + encodeURIComponent(post.id);
-      back.textContent = post.title;
-      bookEl.appendChild(back);
-      bookEl.hidden = false;
-      titleEl.textContent = chapter.title;
-      renderBody(chapter.body);
-      if (chapter.date) {
-        document.getElementById("post-date").textContent = formatDate(chapter.date);
-      }
-    } else if (post && post.chapters) {
-      document.title = post.title + " - sabrina081476";
-      titleEl.textContent = post.title;
-      renderChapterList(post);
-      if (post.date) {
-        document.getElementById("post-date").textContent = formatDate(post.date);
-      }
-    } else if (post) {
+    if (post) {
       document.title = post.title + " - sabrina081476";
       titleEl.textContent = post.title;
       renderBody(post.body);
