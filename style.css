@@ -320,3 +320,72 @@ main {
 .post .post-book {
   margin: 0 0 6px;
 }
+
+/* --- comments under a post --- */
+
+.comments {
+  margin-top: 36px;
+  padding-top: 14px;
+  border-top: 1px solid #d6d6e0;
+}
+
+.comments h4 {
+  margin: 0 0 14px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.comment {
+  margin-bottom: 16px;
+}
+
+.comment-meta {
+  margin: 0 0 2px;
+}
+
+.comment-date {
+  margin-left: 6px;
+  color: #2f2f6b;
+}
+
+.comment-body {
+  margin: 0;
+  white-space: pre-wrap;
+}
+
+.comment-form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-width: 420px;
+  margin-top: 20px;
+}
+
+.comment-form input,
+.comment-form textarea {
+  padding: 4px 6px;
+  border: 1px solid #b8b8c8;
+  border-radius: 0;
+  font: inherit;
+}
+
+.comment-form button {
+  padding: 1px 10px;
+  border: 1px solid #2f2f6b;
+  border-radius: 0;
+  background: #ffffff;
+  color: #2f2f6b;
+  font: inherit;
+  cursor: pointer;
+}
+
+.comment-status {
+  margin-left: 8px;
+  color: #777777;
+}
+
+/* hidden from people; only bots fill it in */
+.comment-trap {
+  position: absolute;
+  left: -9999px;
+}

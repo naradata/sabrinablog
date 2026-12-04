@@ -20,6 +20,20 @@
           <p class="post-dateline" id="post-date"></p>
           <div id="post-body"></div>
         </article>
+
+        <section class="comments" id="comments" hidden>
+          <h4>comments</h4>
+          <div class="comment-list"></div>
+          <form class="comment-form">
+            <input name="commenter" type="text" maxlength="50" placeholder="name" autocomplete="nickname">
+            <input name="website" type="text" tabindex="-1" autocomplete="off" class="comment-trap" aria-hidden="true">
+            <textarea name="body" rows="4" maxlength="3000" placeholder="leave a comment" required></textarea>
+            <div>
+              <button type="submit">post</button>
+              <span class="comment-status"></span>
+            </div>
+          </form>
+        </section>
       </main>
 
       <aside class="sidebar">
@@ -37,12 +51,15 @@
   <script src="dates.js"></script>
   <script src="posts.js"></script>
   <script src="archive-posts.js"></script>
+  <script src="comments.js"></script>
   <script>
     // Shows the post named in the link, e.g. post?id=godsend.
     // New posts get the posts banner; old ones keep the archive banner.
     const id = new URLSearchParams(location.search).get("id");
     const current = POSTS.find((p) => p.id === id);
     const post = current || ARCHIVE.find((p) => p.id === id);
+    // posts and archive posts both get comments
+    if (post) setUpComments(post.id, document.getElementById("comments"));
     if (current) {
       document.getElementById("banner-img").src = "images/roma.jpg";
       const bannerLink = document.getElementById("banner-link");
