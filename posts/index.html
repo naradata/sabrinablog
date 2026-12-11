@@ -4,13 +4,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>posts - sabrina081476</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="/style.css">
 </head>
 <body>
   <div class="page">
     <header class="banner">
-      <img src="images/roma.jpg" alt="">
-      <h1><a href="posts">posts</a></h1>
+      <img src="/images/roma.jpg" alt="">
+      <h1><a href="/posts/">posts</a></h1>
     </header>
 
     <div class="columns">
@@ -21,24 +21,24 @@
       <aside class="sidebar">
         <nav class="sidebar-links">
           <a href="/">home</a>
-          <a href="posts">posts</a>
-          <a href="gallery">gallery</a>
-          <a href="archive">archive</a>
-          <a href="not-memoir">not memoir</a>
+          <a href="/posts/">posts</a>
+          <a href="/gallery">gallery</a>
+          <a href="/archive/">archive</a>
+          <a href="/not-memoir">not memoir</a>
         </nav>
       </aside>
     </div>
   </div>
 
-  <script src="dates.js"></script>
-  <script src="posts.js"></script>
+  <script src="/dates.js"></script>
+  <script src="/posts.js"></script>
   <script>
     // one link per post, each opening that post on its own page
     const list = document.getElementById("post-list");
     for (const post of POSTS) {
       const item = document.createElement("li");
       const link = document.createElement("a");
-      link.href = "post?id=" + encodeURIComponent(post.id);
+      link.href = "/posts/" + encodeURIComponent(post.id);
       link.textContent = post.title;
       item.appendChild(link);
       if (post.date) {
