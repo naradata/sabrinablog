@@ -19,6 +19,32 @@
 
 const POSTS = [
   {
+    id: "untitled-7",
+    date: "2026-12-11 04:10",
+    title: "sabrina081476- Untitled 7",
+    body: `
+I think being kind is a residue left over from pain built up from over the years. Schopenhaur believed this too. He saw suffering as a teacher, a learning opportunity. And once you have known and understood pain, kindness is easy to know and understand as well. Some people turn rather bitter and angry. I guess at some points I lashed out at the world too, in fact, I still do now. I am not perfect. But I think it goes to show that kindness is important, and that it means something to me. People gasp and cry in agony seeing unnecessarily cruel acts happen to women and children and animals yet still think there is a place for unnecessarily cruel acts as long as it's on a minor scale. Perhaps it is a bit of a stretch to say that not holding grace for somebody, or being unable to practice forgiveness is an unnecessarily cruel act, but it sure feels like one to me. The only thing I ever remembered about the Bible was that Jesus loved and forgave everybody. 
+
+When I was seven years old, my grandmother was visiting my brother, dad, stepmom and I at our apartment. She was sitting on our couch, and I was sitting on the floor. I asked her if Jesus ever got angry, and she told me yes. She told me a story and acted it out. I don't remember which story it was but I do remember how fierce her eyes looked when she pretended to defend the needy. I remember feeling really disappointed and asked her if he ever said any bad words, or if he ever hated anybody, to which she said no. And then I remember feeling like she was lying to me. 
+
+But if he could do it then so can I right? I remember as a kid I used to say hate a lot and there would always be some grown up saying "hate is a strong word" scolding me but now that I think about it, it really is a strong word. I don't think I've ever actually hated somebody before, and to think about it seems so extreme to me. I think the older and older I get, the more of my hatred is directed towards the world for failing whoever did wrong to me. The people that have really hurt me, the people who are the most deserving of my hate, get to walk away free. And I'm ok with that. They will learn their lessons anyways. 
+
+If I have to be that lesson, so be it. I've gone through harder things. 
+
+
+
+I am deathly afraid that my brother reads my blog. He probably has checked it out but I doubt he's read through it. Or maybe he has. He's very thoughtful like that. I know he wouldn't ever judge. me, honestly, he probably expects it. I'm sure nothing he has read/will read would shock him. I don't know why I am so afraid. Maybe I am scared that he will feel bad for me, or be concerned, or angry at the world.
+
+
+I don't know
+i should go to bed but i don't know
+
+My life hasn't felt real at all these past few weeks. I think I need to go outside more. It's dark and it's cold all the time, but then I forget which say it is, and then they all start to blend together. And then I am left with this. I have been feeling sad ever since I came back to New York, and then I felt much worse when I thought about my dad dying. And then I thought about it so much that it made me bedridden for a week, and then I was sitting in my philosophy professor's office crying, telling him how I would have to go home before the semester ended and how frustrated I was because I loved his class so much. And none of these things feel very good.
+
+And then the loneliness that I was so sure I was ok with came back into my life in a very painful way, which was temporarily cured, and once again came back to me. Now I feel lonelier than ever, perhaps the most suicidal I have ever been. The past few days have meant almost nothing to me. But the worst part is that even my most depressing days are probably somewhat very normal. This morning I woke up and played piano for a llittle bit, before going outside for a walk. On my walk, I passed a baby with bright blue eyes in a stroller. The sky was also blue, the same shade as its eyes. I don't know why but this moment stuck out to me.
+`
+  },
+  {
     id: "so-sad",
     date: "2026-12-04 00:48",
     title: "sabrina081476- SO SAD",
