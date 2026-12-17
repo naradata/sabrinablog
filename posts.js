@@ -31,7 +31,9 @@ It's almost insane, the lengths I'll go to keep it. I have an entire arsenal of 
 
 This is hard for me, because my other cope is being too picky about who I let in. I have a very small circle of close friends, and I don't really like meeting new people. I do have friends to do things with, but they're entirely different from me. So from the outside, I probably don't seem that lonely, since I have plenty of those kinds of friends.
 
-And then I felt like it was fine to shut so much out of my world, anddddd I'm bored of talking about this. It doesn't matter. I guess my point was, or is, that I tell myself I don't like people, or that someone has to meet certain expectations before I'll approve of a friendship, but none of that shit is real. It's just cope, and I do it sometimes. I wrote all this when I started school again, and it's interesting looking back on it now.
+And then I felt like it was fine to shut so much out of my world, anddddd I'm bored of talking about this. It doesn't matter. I guess my point was, or is, that I tell myself I don't like people, or that someone has to meet certain expectations before I'll approve of a friendship, but none of that shit is real. It's just cope, and I do it sometimes.
+
+I wrote this a few months ago, when I started school again, and it's interesting looking back on it now:
 
 School has been wonderful. It's very cliché, but going outside is good for you. Socializing (especially with new people) is good for you. Moving your body throughout the day is good for you. Having some kind of routine is good for you. Many people who struggle with their mental health will deny this. The solution is far too easy. If all the pain could be erased by a few simple fixes, how could the pain mean anything at all?
 
