@@ -19,6 +19,37 @@
 
 const POSTS = [
   {
+    id: "untitled-9",
+    date: "2026-12-17 04:49",
+    title: "sabrina081476- Untitled 9 December Thursday",
+    body: `
+Sometimes my mom would invite her friends over for dinner and wine. In the summers we'd sit out on the patio around a fire, eating, while I played with the other kids and the adults talked about adult things. I would look up at my mom beneath the glorious halo of lights and tell myself that I wanted that: to sit on my own patio one day, surrounded by people I love, a glass of wine in my hand, legs crossed, with a casual yet sophisticated air. I think about patio lights all the time. They drift into my head while I'm in the middle of something else. Sometimes certain places, a particular kind of lighting, or certain music sets them off, but they visit me multiple times a day.
+
+I've been pretty miserable lately. It's hard to say exactly why; I can trace it to a multitude of reasons I don't particularly feel like elaborating on. Maybe the biggest is loneliness. And boy, do I get awful and cynical when loneliness comes around. I talk about it a lot, because it's a sort of love-hate relationship. I'm so familiar with solitude that I refer to it as a person. How else could I describe the companionship it offers me? Even though I often hate it, and it leaves me feeling like nothing, it sticks around. I've known it so long that getting rid of it would probably be quite difficult.
+
+It's almost insane, the lengths I'll go to keep it. I have an entire arsenal of excuses I can draw from at any time: I'm too busy, I wouldn't be good enough, I don't want it. And saying "I don't want it" (about love) is the biggest cope in the world. Nobody wants to be lonely. Even the word "lonely" carries a negative connotation. You can't use it neutrally the way you can with other words for someone's state. If you tell someone you're lonely, they pity you. They tell you to go outside, meet people, make new friends.
+
+This is hard for me, because my other cope is being too picky about who I let in. I have a very small circle of close friends, and I don't really like meeting new people. I do have friends to do things with, but they're entirely different from me. So from the outside, I probably don't seem that lonely, since I have plenty of those kinds of friends.
+
+And then I felt like it was fine to shut so much out of my world, anddddd I'm bored of talking about this. It doesn't matter. I guess my point was, or is, that I tell myself I don't like people, or that someone has to meet certain expectations before I'll approve of a friendship, but none of that shit is real. It's just cope, and I do it sometimes. I wrote all this when I started school again, and it's interesting looking back on it now.
+
+School has been wonderful. It's very cliché, but going outside is good for you. Socializing (especially with new people) is good for you. Moving your body throughout the day is good for you. Having some kind of routine is good for you. Many people who struggle with their mental health will deny this. The solution is far too easy. If all the pain could be erased by a few simple fixes, how could the pain mean anything at all?
+
+What I've always loved about my computer is that it's the best place to put my thoughts down. I can type nearly as fast as my brain thinks; the last time I took a typing test, I was sitting around 95 wpm. It's not a super impressive number, but it does the job. I have a personal attachment to my words that's hard to explain without sounding extremely narcissistic, pretentious, or miserable. And because writing down my thoughts brings out all these less-than-flattering traits, I've decided to spend less time on my computer.
+
+Spending so much time on the computer can be isolating. There are people to talk to, but you can never really talk with them. So much of communication lives in body language, which is hard to convey outside of a video call. And even on a video call, you're still cut off from real human connection. For some people this is a much easier way to interact, but the easier route is often the less rewarding one.
+
+I believe that when you keep living this way, you grow very comfortable doing the bare minimum, and that can be a deeply depressing feeling. For people like me, who like to wallow in sadness, it's a very dangerous game. I'm lucky, because I find so much comfort in writing, and it's probably what keeps me sane. But most of my words are about my beliefs on "the real world": that if I only learned to play the game better, I too could succeed in a world so unfair. A world that has given me almost nothing, and I'm just supposed to accept that?
+
+I'm ignoring all my priorities now. I want something more.
+
+I never finished my thought, and I'm not really sure what I was getting at.
+
+
+but i was on the train today, staring at the ground, and i started smiling so hard i couldn't contain it. i kept thinking, "wow, my life is awesome. it's so awesome. i just love my life." it sounds so stupid, but i love twitter so much. i've met so many new people, each with new stories to tell and new things to teach me, and they're all just absolutely lovely. i enjoy talking to them, i enjoy seeing their xeets on my timeline. everyone i've met so far has been so funny. they make me laugh and smile and feel present and grounded in my life. and i love all the friends i have now, too. they're such wonderful people. i love them more every day, even the ones i've known for years; my love only grows stronger. love is not a finite resource, especially for me.
+`
+  },
+  {
     id: "untitled-7",
     date: "2026-12-11 04:10",
     title: "sabrina081476- Untitled 7",
